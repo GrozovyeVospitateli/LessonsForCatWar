@@ -14,7 +14,7 @@
 
 Несомненно, это **верх племени** — [Клок Кометы](https://catwar.su/cat1681958), [Зенит](https://catwar.su/cat1676367), [Придира](https://catwar.su/cat1256574), [Лёгкая Лапа](https://catwar.su/cat1585395), [Отражение](https://catwar.su/cat1638432), [Ссора](https://catwar.su/cat569067), [Апогей](https://catwar.su/cat1242238), [Песнь](https://catwar.su/cat1568486), [Мор](https://catwar.su/cat179485), [Лососик](https://catwar.su/cat109925), [Певчая Цикада](https://catwar.su/cat1550407), [Сон Котёнка](https://catwar.su/cat1695967), [Рябинка](https://catwar.su/cat1673837), [Слепозмей](https://catwar.su/cat1663552), [Горностай](https://catwar.su/cat162249), [Пламя Сражения](https://catwar.su/cat1656987).
 
-**Волкодавы** — [Рябинка](https://catwar.su/cat1673837), [Сон Котёнка](https://catwar.su/cat1695967), [Лососик](https://catwar.su/cat109925), [Зенит](https://catwar.net/cat1676367), [Защитник](https://catwar.net/cat1489369).
+**Волкодавы** — [Рябинка](https://catwar.su/cat1673837), [Сон Котёнка](https://catwar.su/cat1695967), [Лососик](https://catwar.su/cat109925), [Зенит](https://catwar.net/cat1676367).
 
 Помимо этого, с какой-либо проблемой ты всегда можешь обратиться к **старшему воителю**, если перечисленные выше коты спят. Список СВ представлен в [Главном блоге](https://catwar.net/blog7185).
 

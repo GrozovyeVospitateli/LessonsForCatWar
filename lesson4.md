@@ -405,7 +405,7 @@ III. **Лекторы проводят котятам экскурсию по в
 ### Список блогов Грозового племени:
 
 <p align="center">
-<a href="https://catwar.su/blog7185">Главный</a> ｜ <a href="https://catwar.su/blog968239">Награды</a> ｜ <a href="https://catwar.su/blog23487">Правила</a>
+<a href="https://catwar.su/blog7185">Главный</a> ｜ <a href="https://catwar.su/blog968239">Награды</a> ｜ <a href="https://catwar.su/blog23487">Устав</a>
 </p>
 
 <p align="center">
@@ -425,7 +425,7 @@ III. **Лекторы проводят котятам экскурсию по в
 </p>
 
 <p align="center">
-<a href="https://catwar.su/blog17745">Грушевание</a> ｜ <a href="https://catwar.su/blog30004">Боевая академия</a> ｜ <a href="https://catwar.su/blog1116702">Рейды</a> ｜ <a href="https://catwar.su/blog699195">Походы</a>
+<a href="https://catwar.su/blog17745">Грушевание</a> ｜ <a href="https://catwar.su/blog30004">Боевая академия</a> ｜ <a href="https://catwar.su/blog699195">Походы</a>
 </p>
 
 <p align="center">
